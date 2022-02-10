@@ -6,6 +6,7 @@ Welcome to the SNAD-data-Harmonization wiki!
 4.	I created a variable called "source" to tell it's pilot, ENSO, or NC.
 5.	Consistent with previous data dump, I implemented exclusion criteria for SAND: MoCA<10, age<45, Prion disease, and bipolar. If you want the full sample just let me know.
 6.	Mail-in packet from IADRC is collected by SNAD for DCed&new recruits. Because of name inconsistency, you are likely to have 2 variables for the same measure. Please remember to pull the 2 variables together to reduce missing. Since we don't usually use mail-in packet (high missing rate), I believe this is a low priority. But I will harmonize this in the future.
+7.	Marital status was collected by IADC before R01. IADC update the demo with most recent marital status in its cross-sectional data (So it is only accurate for the most recent IADC wave).
 
 # History of name generators change:
 Note for FOCAL's interview: Pilot had 6 healh+importmant matters; ENSO added elastic ties generators; NC: workdays and weekends generators are dropped at early of 2021
