@@ -10,6 +10,20 @@ Welcome to the SNAD-data-Harmonization wiki!
 6.	Mail-in packet from IADRC is collected by SNAD for DCed&new recruits. Because of name inconsistency, you are likely to have 2 variables for the same measure. Please remember to pull the 2 variables together to reduce missing. Since we don't usually use mail-in packet (high missing rate), I believe this is a low priority. But I will harmonize this in the future.
 7.	Marital status was collected by IADC before R01. IADC update the demo with most recent marital status in its cross-sectional data (So it is only accurate for the most recent IADC wave).
 
+# INFORMANT report of FOCAL:
+
+1.	Pilotmatch data is R01 harmonized with pilot, meaning only Health/Important matters
+2.	R01raw data is all name generators of R01 (ENSO+NC) without pilot (not recommend for use).
+3.	ENSOmatch data is matched name generators of ENSO and NC (Health/Important matters + anyone else + study partner).
+4.	NCmatch data is matched name generators of NC: workdays and weekends generators are dropped at early of 2021 (All name generators except workdays and weekends ties).
+4.	I created a variable called "source" to tell it's pilot, ENSO, or NC.
+
+# INFORMANT report of INFORMANT:
+
+1.	R01match data is ENSO harmonized with NC (All name generators except workdays and weekends ties)
+2.	R01raw data is all name generators of R01 (ENSO+NC) (not recommend for use).
+3.	I created a variable called "source" to tell it's ENSO, or NC (pilot did not collect informant's report of informant).
+
 # History of name generators change:
 Note for FOCAL's interview: Pilot had 6 healh+importmant matters; ENSO added elastic ties generators; NC: workdays and weekends generators are dropped at early of 2021
 
