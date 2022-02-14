@@ -1,5 +1,7 @@
 Welcome to the SNAD-data-Harmonization wiki!
 
+# FOCAL participant:
+
 1.	Pilotmatch data is R01 harmonized with pilot, meaning only Health/Important matters
 2.	R01raw data is all name generators of R01 without pilot.
 3.	R01match data is matched name generators of ENSO and NC (workdays and weekend ties generators were dropped at early of 2021).
