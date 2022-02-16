@@ -3,7 +3,7 @@ Welcome to the SNAD-data-Harmonization wiki!
 # FOCAL participant:
 
 1.	Pilotmatch data is R01 harmonized with pilot, meaning only Health/Important matters
-2.	R01raw data is all name generators of R01 without pilot.
+2.	R01raw data is all name generators of R01 without pilot (not recommend for use). 
 3.	R01match data is matched name generators of ENSO and NC (workdays and weekend ties generators were dropped at early of 2021).
 4.	I created a variable called "source" to tell it's pilot, ENSO, or NC.
 5.	Consistent with previous data dump, I implemented exclusion criteria for SAND: MoCA<10, age<45, Prion disease, and bipolar. If you want the full sample just let me know.
