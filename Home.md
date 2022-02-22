@@ -10,6 +10,7 @@ Welcome to the SNAD-data-Harmonization wiki!
 6.	Mail-in packet from IADRC is collected by SNAD for DCed&new recruits. Because of name inconsistency, you are likely to have 2 variables for the same measure. Please remember to pull the 2 variables together to reduce missing. Since we don't usually use mail-in packet (high missing rate), I believe this is a low priority. But I will harmonize this in the future.
 7.	Marital status was collected by IADC before R01. IADC update the demo with most recent marital status in its cross-sectional data (So it is only accurate for the most recent IADC wave).
 8.	Bridging capital and cognitive reserve variables are only calculated in the EGOAGG files. If you need them in LONG file, please merge it with EGOAGG using SUBID and date_snad. 
+9.	diagnosis_iadc is date matched consensus cognition diagnosis from IADC; diagnosis_moca is cognition diagnosis derived from MoCA score, this is for outside recruit and people missing diagnosis_iadc. We recommend use diagnosis_iadc if possible, but diagnosis_moca may be preferred when your analytical sample has too many missing in diagnosis_iadc.
 
 # INFORMANT report of FOCAL:
 
