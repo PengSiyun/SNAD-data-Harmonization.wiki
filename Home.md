@@ -18,14 +18,14 @@ Welcome to the SNAD-data-Harmonization wiki!
 3.	ENSOmatch data is matched name generators of ENSO and NC (Health/Important matters + anyone else + study partner).
 4.	NCmatch data is matched name generators of NC: workdays and weekends generators are dropped at early of 2021 (All name generators except workdays and weekends ties).
 5.	I created a variable called "source" to tell it's pilot, ENSO, or NC.
-6.      Since 2022/03/25 FOCAL and INFORMANT alters are in separate csv files rather than all together in one file.
+6.	Since 2022/03/25 FOCAL and INFORMANT alters are in separate csv files rather than all together in one file.
 
 # INFORMANT report of INFORMANT:
 
 1.	R01match data is ENSO harmonized with NC (All name generators except workdays and weekends ties)
 2.	R01raw data is all name generators of R01 (ENSO+NC) (not recommend for use).
 3.	I created a variable called "source" to tell it's ENSO, or NC (pilot did not collect informant's report of informant).
-4.      Since 2022/03/25 FOCAL and INFORMANT alters are in separate csv files rather than all together in one file.
+4.	Since 2022/03/25 FOCAL and INFORMANT alters are in separate csv files rather than all together in one file.
 
 
 # History of name generators change:
