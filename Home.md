@@ -26,6 +26,7 @@ Welcome to the SNAD-data-Harmonization wiki!
 2.	R01raw data is all name generators of R01 (ENSO+NC) (not recommend for use).
 3.	I created a variable called "source" to tell it's ENSO, or NC (pilot did not collect informant's report of informant).
 4.	Since 2022/03/25 FOCAL and INFORMANT alters are in separate csv files rather than all together in one file.
+5.	"SUBID_str" can tell whether there is change in INFORMANT.
 
 
 # History of name generators change:
