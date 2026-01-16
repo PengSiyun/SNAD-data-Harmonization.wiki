@@ -41,7 +41,7 @@ Controls:
 agesnad (Age), white (Race), female (Gender), edu (Education), gds15 (Depression)
 
 Cognitive function:
-moca_raw (MoCA), attention (Attention), speed (Processing speed), execfxn (Executive Function), epmem (Episodic Memory), language (Language), visual (Visual/spatial)
+moca_raw (MoCA), attention (Attention), speed (Processing speed), execfxn (Executive Function), epmem (Episodic Memory), language (Language), visual (Visual/spatial), reserve (cognitive reserve)
 
 Network measures:
 netsize (Network size), pkin (Proportion Kin), pcollege (Proportion college), mstrength (Mean tie strength), diverse (Network diversity), density (Network density), bridging (latent social bridging), bonding (latent social bonding)
