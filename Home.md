@@ -35,4 +35,13 @@ Note for INFORMANT's interview about FOCAL: Pilot had 6 healh+importmant matters
 
 Note for INFORMANT's interview about INFORMANT: Pilot not collected; ENSO added generators; NC: workdays and weekends generators are dropped since beginning of NC
 
+# Frequently use variables:
 
+Controls:
+agesnad (Age), white (Race), female (Gender), edu (Education), gds15 (Depression)
+
+Cognitive function:
+moca_raw (MoCA), attention (Attention), speed (Processing speed), execfxn (Executive Function), epmem (Episodic Memory), language (Language), visual (Visual/spatial)
+
+Network measures:
+netsize (Network size), pkin (Proportion Kin), pcollege (Proportion college), mstrength (Mean tie strength), diverse (Network diversity), density (Network density), bridging (latent social bridging), bonding (latent social bonding)
