@@ -45,3 +45,8 @@ moca_raw (MoCA), attention (Attention), speed (Processing speed), execfxn (Execu
 
 Network measures:
 netsize (Network size), pkin (Proportion Kin), pcollege (Proportion college), mstrength (Mean tie strength), diverse (Network diversity), density (Network density), bridging (latent social bridging), bonding (latent social bonding)
+
+
+# MoCA versions:
+
+1.	We use MoCA 7.0 before 2026 and MoCA 8.0 after xxxxxx
