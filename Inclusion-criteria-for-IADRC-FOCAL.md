@@ -1,6 +1,6 @@
 # Inclusion: 
 
-50+ years old. Since 2022, we only recruit new people with age 65+ 
+50+ years old at the beginning. Since 2022, we only recruit new people with age 65+ 
 
 # Exclusion: 
 
